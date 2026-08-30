@@ -1,0 +1,1166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Teachers' Day | Presidency PU Yeshwantpur</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@400;500;600;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+html,body{
+    width:100%;
+    height:100%;
+    overflow:hidden;
+}
+
+body{
+    font-family:'Baloo 2',sans-serif;
+    background:#fff8ef;
+    color:#292929;
+}
+
+/* ================= BACKGROUND ================= */
+
+body::before{
+    content:"";
+    position:fixed;
+    inset:0;
+    pointer-events:none;
+
+    background:
+        radial-gradient(circle at 10% 10%,#ffdce2 0,transparent 22%),
+        radial-gradient(circle at 90% 85%,#ffe8bd 0,transparent 25%),
+        radial-gradient(circle at 80% 15%,#e3f3e8 0,transparent 20%);
+}
+
+/* ================= PAGES ================= */
+
+.page{
+    position:absolute;
+    inset:0;
+
+    padding:22px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+
+    opacity:0;
+    visibility:hidden;
+
+    transform:translateX(40px);
+
+    transition:
+        opacity .5s ease,
+        transform .5s ease;
+}
+
+.page.active{
+    opacity:1;
+    visibility:visible;
+    transform:translateX(0);
+}
+
+/* ================= OUTER FRAME ================= */
+
+.page::before{
+    content:"";
+
+    position:absolute;
+    inset:15px;
+
+    border:3px solid #292929;
+
+    border-radius:28px;
+
+    pointer-events:none;
+}
+
+.page::after{
+    content:"";
+
+    position:absolute;
+
+    inset:21px;
+
+    border:1px dashed #e59a9f;
+
+    border-radius:23px;
+
+    pointer-events:none;
+}
+
+/* ================= DECORATIONS ================= */
+
+.doodle{
+    position:absolute;
+
+    font-family:'Patrick Hand',cursive;
+
+    font-size:38px;
+
+    color:#d85863;
+
+    z-index:5;
+
+    pointer-events:none;
+}
+
+.d1{
+    top:28px;
+    left:35px;
+    transform:rotate(-12deg);
+}
+
+.d2{
+    bottom:30px;
+    right:40px;
+    transform:rotate(10deg);
+}
+
+.d3{
+    top:35px;
+    right:45px;
+    color:#e5a63e;
+}
+
+.d4{
+    bottom:35px;
+    left:40px;
+    color:#72a87f;
+}
+
+/* ================= MAIN CARD ================= */
+
+.card{
+    width:min(850px,88vw);
+    height:min(87vh,800px);
+
+    display:flex;
+    flex-direction:column;
+
+    align-items:center;
+    justify-content:center;
+
+    text-align:center;
+
+    padding:35px;
+
+    position:relative;
+
+    z-index:2;
+
+
+/* ================= HEADINGS ================= */
+
+.college{
+    font-size:14px;
+
+    font-weight:700;
+
+    letter-spacing:2px;
+
+    color:#d14f5c;
+
+    margin-bottom:5px;
+}
+
+.small-title{
+    font-family:'Patrick Hand',cursive;
+
+    font-size:23px;
+
+    color:#555;
+
+    transform:rotate(-2deg);
+
+    margin-bottom:5px;
+}
+
+h1{
+    font-size:clamp(45px,8vw,82px);
+
+    line-height:.95;
+
+    color:#292929;
+
+    font-weight:700;
+
+    margin-top:5px;
+}
+
+.script{
+    font-family:'Patrick Hand',cursive;
+
+    font-size:clamp(42px,7vw,70px);
+
+    color:#d85762;
+
+    margin-top:4px;
+}
+
+h2{
+    font-size:clamp(32px,6vw,55px);
+
+    color:#292929;
+
+    margin-bottom:10px;
+}
+
+.line{
+    width:100px;
+    height:5px;
+
+    background:#e7a33f;
+
+    border-radius:50%;
+
+    margin:15px auto;
+
+    transform:rotate(-2deg);
+}
+
+/* ================= TEXT ================= */
+
+.message{
+    max-width:650px;
+
+    font-size:clamp(14px,2vw,17px);
+
+    line-height:1.7;
+
+    color:#4a4a4a;
+}
+
+.message b{
+    color:#d14f5c;
+}
+
+/* ================= BUTTON ================= */
+
+.btn{
+    font-family:'Baloo 2',sans-serif;
+
+    font-weight:700;
+
+    border:none;
+
+    cursor:pointer;
+
+    border-radius:14px;
+
+    padding:13px 30px;
+
+    font-size:15px;
+
+    transition:.25s;
+}
+
+.continue{
+    margin-top:25px;
+
+    background:#292929;
+
+    color:white;
+
+    box-shadow:4px 5px 0 #d85762;
+}
+
+.continue:hover{
+    transform:translateY(-3px);
+
+    box-shadow:6px 7px 0 #d85762;
+}
+
+/* ================= DETAILS ================= */
+
+.details{
+    width:min(680px,100%);
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    gap:15px;
+
+    margin-top:5px;
+}
+
+.detail{
+    background:white;
+
+    border:2px solid #292929;
+
+    border-radius:14px;
+
+    padding:16px;
+
+    text-align:left;
+
+    box-shadow:3px 3px 0 #e9b4b8;
+}
+
+.detail.full{
+    grid-column:1/-1;
+}
+
+.label{
+    display:block;
+
+    color:#d14f5c;
+
+    font-family:'Patrick Hand',cursive;
+
+    font-size:21px;
+
+    line-height:1;
+
+    margin-bottom:6px;
+}
+
+.detail strong{
+    font-size:15px;
+
+    color:#333;
+
+    font-weight:600;
+}
+
+/* ================= TEACHER PAGE ================= */
+
+.quote{
+    max-width:680px;
+
+    font-family:'Patrick Hand',cursive;
+
+    font-size:clamp(23px,4vw,35px);
+
+    line-height:1.35;
+
+    color:#d14f5c;
+}
+
+.teacher-text{
+    max-width:650px;
+
+    margin-top:15px;
+
+    font-size:15px;
+
+    line-height:1.8;
+
+    color:#4b4b4b;
+}
+
+.thankyou{
+    margin-top:15px;
+
+    display:inline-block;
+
+    background:#ffe1e4;
+
+    border:2px solid #292929;
+
+    padding:8px 20px;
+
+    border-radius:8px;
+
+    transform:rotate(-2deg);
+
+    font-family:'Patrick Hand',cursive;
+
+    font-size:22px;
+
+    color:#d14f5c;
+}
+
+/* ================= FINAL PAGE ================= */
+
+.final-text{
+    max-width:650px;
+
+    font-size:17px;
+
+    line-height:1.8;
+
+    color:#4a4a4a;
+}
+
+.final-highlight{
+    font-family:'Patrick Hand',cursive;
+
+    color:#d14f5c;
+
+    font-size:30px;
+}
+
+.question{
+    margin-top:20px;
+
+    font-family:'Patrick Hand',cursive;
+
+    font-size:32px;
+
+    color:#292929;
+}
+
+.buttons{
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    gap:18px;
+
+    margin-top:18px;
+
+    min-height:60px;
+}
+
+.yes{
+    background:#d85762;
+
+    color:white;
+
+    box-shadow:3px 4px 0 #292929;
+}
+
+.yes:hover{
+    transform:translateY(-3px) rotate(-1deg);
+}
+
+.no{
+    background:white;
+
+    color:#292929;
+
+    border:2px solid #292929;
+
+    box-shadow:3px 3px 0 #e5a63e;
+}
+
+/* ================= SUCCESS ================= */
+
+.success{
+    display:none;
+
+    margin-top:18px;
+
+    animation:pop .45s ease;
+}
+
+.success.show{
+    display:block;
+}
+
+.success h3{
+    font-family:'Patrick Hand',cursive;
+
+    color:#d14f5c;
+
+    font-size:42px;
+}
+
+.success p{
+    font-size:15px;
+
+    line-height:1.6;
+}
+
+@keyframes pop{
+
+    from{
+        transform:scale(.7);
+        opacity:0;
+    }
+
+    to{
+        transform:scale(1);
+        opacity:1;
+    }
+
+}
+
+/* ================= TOAST ================= */
+
+.toast{
+    position:fixed;
+
+    left:50%;
+    bottom:30px;
+
+    transform:
+        translate(-50%,30px);
+
+    background:#292929;
+
+    color:white;
+
+    padding:12px 22px;
+
+    border-radius:12px;
+
+    font-size:15px;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.35s;
+
+    z-index:100;
+
+    box-shadow:4px 4px 0 #d85762;
+}
+
+.toast.show{
+    opacity:1;
+
+    transform:
+        translate(-50%,0);
+}
+
+/* ================= MOBILE ================= */
+
+@media(max-width:600px){
+
+    .page{
+        padding:12px;
+    }
+
+    .page::before{
+        inset:10px;
+    }
+
+    .page::after{
+        inset:15px;
+    }
+
+    .card{
+        width:88vw;
+        height:87vh;
+
+        padding:25px 18px;
+    }
+
+    .logo{
+        width:70px;
+        height:70px;
+    }
+
+    .college{
+        font-size:11px;
+        letter-spacing:1px;
+    }
+
+    .details{
+        grid-template-columns:1fr;
+        gap:10px;
+    }
+
+    .detail.full{
+        grid-column:auto;
+    }
+
+    .detail{
+        padding:12px;
+    }
+
+    .detail strong{
+        font-size:13px;
+    }
+
+    .teacher-text{
+        font-size:13px;
+        line-height:1.65;
+    }
+
+    .message{
+        font-size:13px;
+    }
+
+    .final-text{
+        font-size:14px;
+    }
+
+    .question{
+        font-size:27px;
+    }
+
+    .buttons{
+        flex-direction:column;
+    }
+
+    .doodle{
+        font-size:27px;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+<!-- =====================================================
+                        PAGE 1
+===================================================== -->
+
+<section class="page active" id="page1">
+
+    <div class="doodle d1">♡</div>
+    <div class="doodle d2">✿</div>
+    <div class="doodle d3">✦</div>
+    <div class="doodle d4">♡</div>
+
+
+    <div class="card">
+
+        <!-- YOUR ACTUAL LOGO -->
+        <img
+            src="./logo.png"
+            class="logo"
+            alt="Presidency PU Yeshwantpur Logo"
+        >
+
+
+        <div class="college">
+            PRESIDENCY PU COLLEGE • YESHWANTPUR
+        </div>
+
+
+        <div class="small-title">
+            hey teachers...
+        </div>
+
+
+        <h1>
+            TEACHERS'
+        </h1>
+
+
+        <div class="script">
+            Day!
+        </div>
+
+
+        <div class="line"></div>
+
+
+        <p class="message">
+
+            We, the <b>Student Council</b> and our fellow students,
+            wanted to do something a little special for all of you.
+
+            <br><br>
+
+            So here's our little invitation
+            to celebrate Teachers' Day together!
+
+        </p>
+
+
+        <button
+            class="btn continue"
+            onclick="nextPage(2)"
+        >
+            Okay, let's go →
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+                        PAGE 2
+===================================================== -->
+
+<section class="page" id="page2">
+
+    <div class="doodle d1">♡</div>
+    <div class="doodle d2">✿</div>
+    <div class="doodle d3">✦</div>
+    <div class="doodle d4">♡</div>
+
+
+    <div class="card">
+
+        <div class="small-title">
+            save the date!
+        </div>
+
+
+        <h2>
+            Here's Everything
+        </h2>
+
+
+        <div class="line"></div>
+
+
+        <div class="details">
+
+
+            <div class="detail">
+
+                <span class="label">
+                    Date
+                </span>
+
+                <strong>
+                    05 / 09 / 2026
+                </strong>
+
+            </div>
+
+
+            <div class="detail">
+
+                <span class="label">
+                    Time
+                </span>
+
+                <strong>
+                    From 12:00 Noon
+                </strong>
+
+            </div>
+
+
+            <div class="detail full">
+
+                <span class="label">
+                    Venue
+                </span>
+
+                <strong>
+                    Presidency PU College Yeshwantpur
+                </strong>
+
+            </div>
+
+
+            <div class="detail full">
+
+                <span class="label">
+                    Dress Code for Teachers
+                </span>
+
+                <strong>
+                    Guns & Roses
+                </strong>
+
+            </div>
+
+
+            <div class="detail full">
+
+                <span class="label">
+                    Invited By
+                </span>
+
+                <strong>
+                    Student Council & Fellow Students
+                </strong>
+
+            </div>
+
+
+        </div>
+
+
+        <button
+            class="btn continue"
+            onclick="nextPage(3)"
+        >
+            Got it! →
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+                        PAGE 3
+===================================================== -->
+
+<section class="page" id="page3">
+
+    <div class="doodle d1">♡</div>
+    <div class="doodle d2">✿</div>
+    <div class="doodle d3">✦</div>
+    <div class="doodle d4">♡</div>
+
+
+    <div class="card">
+
+        <div class="small-title">
+            before you go...
+        </div>
+
+
+        <h2>
+            A little thank you
+        </h2>
+
+
+        <div class="line"></div>
+
+
+        <p class="quote">
+
+            "You teach us more than what's
+            written in a textbook."
+
+        </p>
+
+
+        <p class="teacher-text">
+
+            You are there when we need someone to guide us,
+            encourage us when things get difficult, and
+            celebrate with us when things go right.
+
+            <br><br>
+
+            From lessons and exams to all the random moments
+            in class, you've been a big part of our journey.
+
+            <br><br>
+
+            We might not say it enough, but we really do
+            appreciate everything you do for us.
+
+        </p>
+
+
+        <div class="thankyou">
+            Thank you, teachers! ❤️
+        </div>
+
+
+        <button
+            class="btn continue"
+            onclick="nextPage(4)"
+        >
+            One last thing →
+        </button>
+
+    </div>
+
+</section>
+
+
+
+<!-- =====================================================
+                        PAGE 4
+===================================================== -->
+
+<section class="page" id="page4">
+
+    <div class="doodle d1">♡</div>
+    <div class="doodle d2">✿</div>
+    <div class="doodle d3">✦</div>
+    <div class="doodle d4">♡</div>
+
+
+    <div class="card">
+
+        <div class="small-title">
+            okay... this is important
+        </div>
+
+
+        <h2>
+            We hope you come!
+        </h2>
+
+
+        <div class="line"></div>
+
+
+        <p class="final-text">
+
+            We hope that you all will attend the event
+            and make our day
+
+            <br>
+
+            <span class="final-highlight">
+                precious, fun & memorable!
+            </span>
+
+            <br><br>
+
+            It really wouldn't be the same without you.
+
+        </p>
+
+
+        <div class="question">
+            Will you attend the event? 🥺
+        </div>
+
+
+        <div class="buttons">
+
+            <button
+                class="btn yes"
+                onclick="yesClicked()"
+            >
+                YES, I'LL COME! 🥳
+            </button>
+
+
+            <button
+                class="btn no"
+                id="noBtn"
+                onclick="noClicked()"
+            >
+                NO
+            </button>
+
+        </div>
+
+
+        <div
+            class="success"
+            id="success"
+        >
+
+            <h3>
+                YAYYYYY! 🥳
+            </h3>
+
+            <p>
+                We knew you'd say yes! 😂
+                <br>
+                See you on Teachers' Day! ❤️
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+
+<!-- Toast -->
+
+<div
+    class="toast"
+    id="toast">
+</div>
+
+
+
+<script>
+
+/* ================= PAGE CHANGE ================= */
+
+function nextPage(number){
+
+    document
+        .querySelectorAll(".page")
+        .forEach(page => {
+
+            page.classList.remove("active");
+
+        });
+
+
+    document
+        .getElementById("page" + number)
+        .classList.add("active");
+
+}
+
+
+
+/* ================= YES ================= */
+
+function yesClicked(){
+
+    document
+        .getElementById("success")
+        .classList.add("show");
+
+
+    document
+        .getElementById("noBtn")
+        .style.display="none";
+
+
+    showToast(
+        "Yesss! See you there! 🥳"
+    );
+
+}
+
+
+
+/* ================= NO ================= */
+
+let noAttempts=0;
+
+
+function noClicked(){
+
+    noAttempts++;
+
+
+    if(noAttempts===1){
+
+        showToast(
+            "Think once again 🥺🥺"
+        );
+
+        return;
+
+    }
+
+
+    showToast(
+        "Nope... you can't escape 😂"
+    );
+
+
+    runAway();
+
+}
+
+
+
+/* ================= RUNNING BUTTON ================= */
+
+function runAway(){
+
+    const button =
+        document.getElementById("noBtn");
+
+
+    button.style.position="fixed";
+
+
+    const padding=25;
+
+
+    const maxX =
+        window.innerWidth -
+        button.offsetWidth -
+        padding;
+
+
+    const maxY =
+        window.innerHeight -
+        button.offsetHeight -
+        padding;
+
+
+    const randomX =
+        Math.max(
+            padding,
+            Math.random()*maxX
+        );
+
+
+    const randomY =
+        Math.max(
+            padding,
+            Math.random()*maxY
+        );
+
+
+    button.style.left =
+        randomX+"px";
+
+
+    button.style.top =
+        randomY+"px";
+
+}
+
+
+
+/* ================= MOUSE ================= */
+
+document
+    .getElementById("noBtn")
+    .addEventListener(
+        "mouseenter",
+        function(){
+
+            if(noAttempts>=1){
+
+                runAway();
+
+            }
+
+        }
+    );
+
+
+
+/* ================= MOBILE ================= */
+
+document
+    .getElementById("noBtn")
+    .addEventListener(
+        "touchstart",
+        function(){
+
+            if(noAttempts>=1){
+
+                runAway();
+
+            }
+
+        }
+    );
+
+
+
+/* ================= TOAST ================= */
+
+function showToast(message){
+
+    const toast =
+        document.getElementById("toast");
+
+
+    toast.innerText=message;
+
+
+    toast.classList.add("show");
+
+
+    setTimeout(
+        function(){
+
+            toast.classList.remove("show");
+
+        },
+        2300
+    );
+
+}
+
+</script>
+
+</body>
+</html>
